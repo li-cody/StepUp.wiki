@@ -1,4 +1,4 @@
-# Dashboard View Controller
+# DashboardViewController
 
 The Dashboard view currently consists of a table view with a navigation bar on top. Embedded in the navigation bar is a menu button that takes you back to the side menu. 
 

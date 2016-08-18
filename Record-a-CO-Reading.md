@@ -1,4 +1,4 @@
-# Record a CO Reading
+# RecordCOViewController
 
 Here is a list of all of the outlets in the controller class:
 

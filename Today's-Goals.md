@@ -1,4 +1,4 @@
-# Today's Goals
+# TodaysGoalsViewController
 
 This view is divided into two main views: The progress ring at the top and current stats at the bottom.  
 ![](https://github.com/cl305/StepUp/blob/master/Wiki%20Images/TodaysGoals.png)

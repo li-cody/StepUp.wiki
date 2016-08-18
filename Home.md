@@ -4,4 +4,3 @@ Progress ring uses [KDCircularProgress](https://github.com/kaandedeoglu/KDCircul
 
 The graph is displayed using [Charts](https://github.com/danielgindi/Charts). A tutorial can be found [here](https://www.codebeaulieu.com/56/How-To-Make-Beautiful-iso-charts-by-example). 
 
-The calendar is displayed using [CalendarView](https://github.com/n8armstrong/CalendarView).

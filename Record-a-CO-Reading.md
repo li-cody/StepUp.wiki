@@ -1,7 +1,5 @@
 # Record a CO Reading
 
-![](https://github.com/cl305/StepUp/blob/master/Wiki%20Images/RecordCO.png)
-
 Here is a list of all of the outlets in the controller class:
 
 ```swift
@@ -24,4 +22,8 @@ The below function uses the UIImagePickerController API to access the camera on 
         }
     }
 ```
+
+![](https://github.com/cl305/StepUp/blob/master/Wiki%20Images/RecordCO.png)
+
+
 

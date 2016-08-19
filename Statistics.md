@@ -63,4 +63,5 @@ The following lines are used to populate the chart view with a configured data s
       chartView.data = chartData
 ```
 
+![](https://github.com/cl305/StepUp/blob/master/Wiki%20Images/Statistics.png)
 

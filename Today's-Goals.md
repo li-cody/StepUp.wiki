@@ -1,7 +1,9 @@
 # TodaysGoalsViewController
 
-This view is divided into two main views: The progress ring at the top and current stats at the bottom.  
-![](https://github.com/cl305/StepUp/blob/master/Wiki%20Images/TodaysGoals.png)
+This view is divided into two main views: The progress ring at the top and current stats at the bottom.
+
+Progress ring uses [KDCircularProgress](https://github.com/kaandedeoglu/KDCircularProgress). A tutorial can be found [here](https://www.andrewcbancroft.com/2015/07/09/circular-progress-indicator-in-swift/).
+  
 
 This is a list of the outlets available in view controller:
 
@@ -35,4 +37,6 @@ Line 55 uses ```func newAngle()``` to calculate the angle that the progress bar 
 ```swift
 progressCircle.animateToAngle(newAngle(), duration: 1, completion: nil)
 ```
+
+![](https://github.com/cl305/StepUp/blob/master/Wiki%20Images/TodaysGoals.png)
 

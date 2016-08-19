@@ -1,6 +1,6 @@
 # Overview
 
-The motivational messages section of the app is divided into three separate views and corresponding controllers: MMView, EditMessageView, and AddMessageView. 
+The motivational messages section of the app is divided into three separate views and corresponding controllers: MMView, EditMessageView, and AddMessageView. Most of the data passing is done in MMViewController. EditMessageViewController and AddMessageViewController are simply responsible for loading in messages as well as handling segues out of the view. 
 
 # MMViewController
 
@@ -52,3 +52,24 @@ This function allows the user to edit a message by tapping on it. It simply pass
         }
     }
 ```
+![](https://github.com/cl305/StepUp/blob/master/Wiki%20Images/Messages.png)
+
+# EditMessageViewController
+
+The outlet below is the only one available in this class:
+```swift
+    @IBOutlet weak var editMessageField: UITextField!
+```
+
+![](https://github.com/cl305/StepUp/blob/master/Wiki%20Images/EditMessage.png)
+
+# AddMessageViewController
+
+Here is a list of available outlets:
+
+```swift
+    @IBOutlet weak var cancelButton: UIBarButtonItem!
+    @IBOutlet weak var messageField: UITextView!
+```
+
+![](https://github.com/cl305/StepUp/blob/master/Wiki%20Images/AddMessage.png)

@@ -2,6 +2,10 @@
 
 This view is split into three different parts: a regular view that has a picker view embedded into it that allows you to change which type of data is displayed by the chart, the chart view itself in the middle, and the categorical statistics in the views at the bottom. 
 
+The graph is displayed using [Charts](https://github.com/danielgindi/Charts). A tutorial can be found [here](https://www.codebeaulieu.com/56/How-To-Make-Beautiful-iso-charts-by-example). 
+
+
+
 Here are a list of outlets available in this controller class:
 
 ```swift
